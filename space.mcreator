@@ -1,46 +1,14 @@
 {
-  "mod_elements": [
-    {
-      "name": "Moonsauce",
-      "type": "fluid",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "moonsauce",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/space/models/block/moonsauce.json",
-          "src/main/java/net/mcreator/space/block/MoonsauceBlock.java",
-          "src/main/java/net/mcreator/space/fluid/MoonsauceFluid.java",
-          "src/main/java/net/mcreator/space/item/MoonsauceItem.java",
-          "src/main/resources/assets/space/blockstates/moonsauce.json",
-          "src/main/resources/assets/space/models/item/moonsauce_bucket.json",
-          "src/main/java/net/mcreator/space/fluid/types/MoonsauceFluidType.java"
-        ]
-      }
-    }
-  ],
+  "mod_elements": [],
   "variable_elements": [],
   "sound_elements": [],
-  "tag_elements": {
-    "BLOCKS:minecraft:replaceable": [
-      "~CUSTOM:Moonsauce"
-    ]
-  },
+  "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {
-      "fluid.space.moonsauce": "Moonsauce",
-      "item.space.moonsauce_bucket": "Moonsauce Bucket",
-      "block.space.moonsauce": "Moonsauce",
-      "fluid_type.space.moonsauce": "Moonsauce"
-    }
+    "en_us": {}
   },
   "metadata": {
     "files": [
-      "src/main/java/net/mcreator/space/init/SpaceModFluidTypes.java",
-      "src/main/java/net/mcreator/space/init/SpaceModFluids.java",
-      "src/main/java/net/mcreator/space/init/SpaceModBlocks.java",
-      "src/main/java/net/mcreator/space/init/SpaceModItems.java",
       "src/main/resources/pack.mcmeta",
       "src/main/java/net/mcreator/space/SpaceMod.java",
       "src/main/resources/META-INF/mods.toml"
