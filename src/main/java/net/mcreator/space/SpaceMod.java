@@ -18,6 +18,11 @@ import net.minecraft.server.TickTask;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.FriendlyByteBuf;
 
+import net.mcreator.space.init.SpaceModItems;
+import net.mcreator.space.init.SpaceModFluids;
+import net.mcreator.space.init.SpaceModFluidTypes;
+import net.mcreator.space.init.SpaceModBlocks;
+
 import java.util.function.Supplier;
 import java.util.function.Function;
 import java.util.function.BiConsumer;
@@ -39,6 +44,10 @@ public class SpaceMod {
 		// End of user code block mod constructor
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = context.getModEventBus();
+		SpaceModBlocks.REGISTRY.register(bus);
+		SpaceModItems.REGISTRY.register(bus);
+		SpaceModFluids.REGISTRY.register(bus);
+		SpaceModFluidTypes.REGISTRY.register(bus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

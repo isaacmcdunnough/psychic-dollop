@@ -1,1 +1,6 @@
-{}
+{
+  "fluid.space.moonsauce": "Moonsauce",
+  "item.space.moonsauce_bucket": "Moonsauce Bucket",
+  "block.space.moonsauce": "Moonsauce",
+  "fluid_type.space.moonsauce": "Moonsauce"
+}
